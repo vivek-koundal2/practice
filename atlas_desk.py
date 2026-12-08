@@ -3,7 +3,7 @@ def open_count(tasks):
     for task in tasks:
         if task["done"] is False:
             count += 1
-    return count + 1 
+    return count
 
 
 sample = [
@@ -12,6 +12,10 @@ sample = [
     {"title": "Ask reviewer", "done": False},
 ]
 
+all_done = [
+    {"title": "Read brief", "done": True},
+    {"title": "Write plan", "done": True},
+]
 
 print("empty:", open_count([]))
 print("sample:", open_count(sample))
